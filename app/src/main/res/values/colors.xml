@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The window background the Activity paints before Compose takes over: the same white as
+         LightColors.background in ui/theme/Tokens.kt, so the first frame is already the right
+         colour rather than a flash of something else. -->
+    <color name="pulse_window_bg_light">#FFFFFFFF</color>
+</resources>
